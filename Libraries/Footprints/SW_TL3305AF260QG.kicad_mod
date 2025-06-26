@@ -1,0 +1,407 @@
+(footprint "SW_TL3305AF260QG"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 3.5 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8fa9ce0b-8166-4be2-9190-0f95e1b2cb8c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_TL3305AF260QG"
+		(at 9 3.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4462e847-d818-43c9-b819-f5e044519633")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4796f60c-3a13-4a54-b1a8-3bc15bbc933e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32432bc1-2bb8-4709-8457-d64acaff435d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purpose" "Reset"
+		(at 0 -0.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5d35913-a6bd-413e-bed3-f05575763520")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "TT Electronics/BI"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2801295-7428-4f8b-a6aa-b82c72239b69")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "1.8mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c633ddf-a2c1-4880-875e-51f96b22e2dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "TT Electronics/BI"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66df76c8-c413-48c0-b821-667844800996")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cdba1bf8-85b5-4456-a24f-9be1f5c170dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/35WR100KLFTR/TT/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dba48c7c-1e88-49b3-aac7-dc983e1acfa8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1b4490d-1e5b-41c6-b8a2-59d89b892f55")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9082e9c1-fa32-4bd7-a7d5-464abef956f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/35WR100KLFTR/TT/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cfed4c5-ce82-4526-9c38-18902ee84fcf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "35WR100KLFTR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b3b2757-d2ec-4395-9493-70762139c681")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "100 kOhms 0.1W, 1/10W - Surface Mount Trimmer Potentiometer Cermet 1.0 Turn Top Adjustment"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c358c501-7ab8-4ca4-a359-a55b7db2c62c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6575403-0b64-4bea-80bd-6d536f320b54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "TT Electronics/BI"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a40a9fec-fcea-4c33-94da-408915660775")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purpose" "Reset"
+		(at 0 -0.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4bd337da-f55c-4f7b-b959-c10fc0583c43")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.25 -2.4)
+		(end -2.25 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8831398-5ea5-4329-82d4-fe8fb732edf4")
+	)
+	(fp_line
+		(start -2.25 -2.4)
+		(end 2.25 -2.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92466b28-cef2-4942-9b7a-cd29a8dc3c1e")
+	)
+	(fp_line
+		(start 2.25 2.1)
+		(end -2.25 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "28c6239c-9490-40f6-9185-660fc085e2aa")
+	)
+	(fp_line
+		(start 2.25 2.1)
+		(end 2.25 -2.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b2c4426-42fa-440a-86a5-8f83df9ae948")
+	)
+	(fp_circle
+		(center -2.7 -3.75)
+		(end -2.6 -3.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "cf1b3d67-9e86-469c-b309-ef91d4c22bc7")
+	)
+	(fp_line
+		(start -2.5 -4.8)
+		(end -2.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6442d614-c0a2-4aea-9f70-199bdec4c768")
+	)
+	(fp_line
+		(start -2.5 -4.8)
+		(end 2.5 -4.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "47527c97-520f-4c74-957b-90ec8165cfce")
+	)
+	(fp_line
+		(start 2.5 4.5)
+		(end -2.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f9dfe350-5ef4-4a9f-9806-9c477c2530d7")
+	)
+	(fp_line
+		(start 2.5 4.5)
+		(end 2.5 -4.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2f0601b0-0b72-4240-be66-bf13c156d04c")
+	)
+	(fp_line
+		(start -2.25 -2.4)
+		(end -2.25 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0400dfce-0585-4ae7-ab1e-45eb72be2402")
+	)
+	(fp_line
+		(start -2.25 -2.4)
+		(end 2.25 -2.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5f452802-fc4a-4b71-b6a3-d0d889ceb04f")
+	)
+	(fp_line
+		(start 2.25 2.1)
+		(end -2.25 2.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4969d6e-f776-47c4-926a-265b61dd9e66")
+	)
+	(fp_line
+		(start 2.25 2.1)
+		(end 2.25 -2.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f6e04dd-b160-45fa-a44a-13f39e229dda")
+	)
+	(fp_circle
+		(center -2.7 -3.75)
+		(end -2.6 -3.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "55bb2c50-7dc6-4089-b562-700021e4cb0e")
+	)
+	(pad "1" smd rect
+		(at -1.5 -3.75)
+		(size 1.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "6dfb6542-943b-4787-a80a-8a7cd24babbb")
+	)
+	(pad "2" smd rect
+		(at -1.5 3.45)
+		(size 1.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "ee0ee8f5-b2c8-4d35-be47-bc9538553a1e")
+	)
+	(pad "3" smd rect
+		(at 1.5 -3.75)
+		(size 1.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "dbf2ca76-bb0e-4a2c-b92b-9a1a3badc7d1")
+	)
+	(pad "4" smd rect
+		(at 1.5 3.45)
+		(size 1.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "e09cd707-c95b-4c9f-a2aa-10e776a1d99c")
+	)
+	(embedded_fonts no)
+)

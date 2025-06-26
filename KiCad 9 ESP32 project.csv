@@ -1,0 +1,49 @@
+ID,Designator,Footprint,Qty,Designation,DNP,Exclude from BOM,Exclude from Board,Datasheet,MANUFACTURER
+1,C20,Capacitor_SMD:C_0805_2012Metric,1,100p,,,,~,
+2,"C17,C24,C25",Capacitor_SMD:C_0805_2012Metric,3,10n,,,,~,
+3,"C1,C2,C5,C8,C10,C13,C14,C15,C16,C18,C21,C23",Capacitor_SMD:C_0805_2012Metric,12,0.1u,,,,~,
+4,"C6,C11,C22",Capacitor_SMD:C_0805_2012Metric,3,1u,,,,~,
+5,C9,ESP32 Project Footprints:LEDC2012X120N,1,4.7u,,,,https://content.kemet.com/datasheets/KEM_T2005_T491.pdf,
+6,"C3,C4,C7,C12",ESP32 Project Footprints:LEDC2012X120N,4,10u,,,,https://content.kemet.com/datasheets/KEM_T2005_T491.pdf,
+7,C19,Capacitor_SMD:C_0805_2012Metric,1,10u,,,,~,
+8,"R15,R16,R20,R22",Resistor_SMD:R_0805_2012Metric,4,50,,,,~,
+9,"R10,R14,R18",Resistor_SMD:R_0805_2012Metric,3,330,,,,~,
+10,"R7,R8,R9",Resistor_SMD:R_0805_2012Metric,3,470,,,,~,
+11,"R11,R30",Resistor_SMD:R_0805_2012Metric,2,1K,,,,~,
+12,"SW1,SW2",ESP32 Project Footprints:SW_TL3305AF260QG,2,1101NE,,,,https://www.sparkfun.com/datasheets/Components/1101.pdf,E-Switch
+13,"R5,R26,R28",Resistor_SMD:R_0805_2012Metric,3,2K,,,,~,
+14,"R1,R2,R19,R23,R32,R33,R34",Resistor_SMD:R_0805_2012Metric,7,10K,,,,~,
+15,R6,Resistor_SMD:R_0805_2012Metric,1,20K,,,,~,
+16,R31,Resistor_SMD:R_0805_2012Metric,1,22K,,,,~,
+17,"R27,R29",Resistor_SMD:R_0805_2012Metric,2,1M,,,,~,
+18,F1,ESP32 Project Footprints:FUSC3226X100N,1,0ZCH0110AF2E,,,,https://www.belfuse.com/resources/datasheets/circuitprotection/ds-cp-0zch-series.pdf,
+19,R12,Resistor_SMD:R_0805_2012Metric,1,22K1,,,,~,
+20,R17,ESP32 Project Footprints:TRIM_35WR100KLFTR,1,35WR100KLFTR,,,,,TT Electronics/BI
+21,R13,Resistor_SMD:R_0805_2012Metric,1,47K5,,,,~,
+22,"R24,R25",Resistor_SMD:R_0805_2012Metric,2,4K7,,,,~,
+23,"R3,R4",Resistor_SMD:R_0805_2012Metric,2,5k1,,,,~,
+24,J4,ESP32 Project Footprints:JST_B4B-XH-AM__LF__SN_,1,B4B-XH-AM,,,,,JST
+25,"Q2,Q3",Package_TO_SOT_SMD:SOT-23,2,BC817,,,,https://www.onsemi.com/pub/Collateral/BC818-D.pdf,
+26,D3,ESP32 Project Footprints:LEDC2012X120N,1,Blue,,,,https://componentsearchengine.com/Datasheets/1/LTST-C170TBKT.pdf,
+27,U7,ESP32 Project Footprints:PSON65P250X250X100-8N,1,BME280,,,,,Bosch
+28,MK1,ESP32 Project Footprints:CUI_CMC-5042PF-AC,1,CMC-5042PF-AC,,,,,CUI INC
+29,J6,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1,Conn_01x05,,,,~,
+30,U4,Package_DFN_QFN:SiliconLabs_QFN-20-1EP_3x3mm_P0.5mm_EP1.8x1.8mm,1,CP2102N-A02-GQFN20,,,,https://www.silabs.com/documents/public/data-sheets/cp2102n-datasheet.pdf,Silicon Laboratories
+31,U3,ESP32 Project Footprints:MODULE_ESP32-C3-WROOM-02-H4,1,ESP32-C3-WROOM-02-H4,,,,,Espressif
+32,FB1,ESP32 Project Footprints:BEADC2012X105N,1,FBMJ2125HM330-T,,,,,
+33,"D2,D5",ESP32 Project Footprints:LEDC2012X120N,2,Green,,,,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/895/LTST-C170GKT.pdf,
+34,J3,ESP32 Project Footprints:AMPHENOL_GSD090012SEU,1,GSD090012SEU,,,,,Amphenol
+35,J2,ESP32 Project Footprints:JST_B2B-PH-SM4-TB,1,JST_2mm_LiPo,,,,~,JST
+36,U2,ESP32 Project Footprints:VREG_LM1117MPX-3.3,1,LM1117MPX-3.3_NOPB,,,,http://www.ti.com/lit/ds/symlink/lm1117.pdf,Texas Instruments
+37,U8,ESP32 Project Footprints:SOT65P210X110-5N,1,MAX4466EXK+T,,,,,Analog Devices Inc.
+38,U1,Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm,1,MCP73871,,,,https://www.snapeda.com/parts/MCP73871-2CCI/ML/Microchip/datasheet/,Microchip
+39,"D1,D4,D6",ESP32 Project Footprints:LEDC2012X120N,3,Red,,,,https://componentsearchengine.com/Datasheets/1/LTST-C170KRKT.pdf,
+40,Q1,ESP32 Project Footprints:TRANS_TEMT6000X01,1,TEMT6000X01,,,,,VISHAY
+41,TP3,TestPoint:TestPoint_Pad_D1.0mm,1,Test CLK,,,,~,
+42,TP5,TestPoint:TestPoint_Pad_D1.0mm,1,TEST CS,,,,~,
+43,TP4,TestPoint:TestPoint_Pad_D1.0mm,1,TEST CS_SD,,,,~,
+44,TP2,TestPoint:TestPoint_Pad_D1.0mm,1,Test MISO,,,,~,
+45,TP1,TestPoint:TestPoint_Pad_D1.0mm,1,Test MOSI,,,,~,
+46,J1,ESP32 Project Footprints:BELFUSE_SS-52400-002,1,USB_C_Receptacle,,,,https://www.usb.org/sites/default/files/documents/usb_type-c.zip,BelFuse
+47,U5,ESP32 Project Footprints:SOT-23-6,1,USBLC6-2SC6,,,,https://www.st.com/resource/en/datasheet/usblc6-2.pdf,STMicroelectronics
+48,U6,ESP32 Project Footprints:SOIC127P790X216-8N,1,W25Q32JVSSIQ,,,,,Winbond

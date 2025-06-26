@@ -1,0 +1,9 @@
+### Missing 3D models - created on 2025-06-24 19:00
+### Printed by checking_3D_models plugin
+Board file: C:\Users\91755\Documents\PCB Design\KiCad 9 ESP32 project\KiCad 9 ESP32 project.kicad_pcb
+3D missing models written to:
+C:\Users\91755\Documents\PCB Design\KiCad 9 ESP32 project\KiCad 9 ESP32 project_missing3Dmodels.txt
+-------
+-------
+NUM of 3D missing models:0
+checked extensions ['.stp', '.step', '.stpZ']
